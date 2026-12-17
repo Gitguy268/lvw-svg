@@ -57,3 +57,9 @@ The final Convert build and cache succeeded. Full Chromium suite passed 218 test
 ## 2026-12-17 · Exports
 
 Disabling LoRA changed 190 SVGs and reduced CLIP by 0.000638. Compared final SVG strings on all 300 cached feature rows. MLX, custom GGUF and ONNX FP32 and FP16 matched all 300. The first INT8 attempt matched 297. Compared reconstruction error on the 1,000 training features. Grouping the frozen projection by 64 and LoRA weights by 16 reduced mean absolute logit error from 0.02765 to 0.01635. Final INT8 matched 300/300 and occupied 601,753 bytes. Verified all three ONNX files again with ONNX Runtime Web 1.31.1 using the WASM backend in Node. GGUF requires the custom loader. No standalone llama.cpp model or full browser transformer was produced.
+
+## 2026-12-17 · Publication and verification
+
+Published Gitguy268/lvw-svg at a072aee and verified it with a fetch. Updated all four Lucasgitguy-co/Unlimited-Vector-Text repositories and verified the staged files against remote Git blob IDs or LFS SHA-256 hashes. The main revision is 8cc4acf5 (70 repository entries), MLX 4c9b6847 (24), GGUF b816abb9 (24) and ONNX 15002fd6 (26). Downloaded the public 431,691-byte comparison sheet from Hugging Face and gate.json from GitHub and verified byte equality. Confirmed the portfolio script matches its remote branch and Convert PR 6 remains open and unmerged. Modal spend was $0.
+
+[GitHub Actions run 50074617563](https://github.com/Gitguy268/lvw-svg/actions/runs/50074617563) passed in 58 seconds, including the frozen file hashes, corpus regeneration, projection checks and SVG safety tests.
