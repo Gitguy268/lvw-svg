@@ -1,0 +1,20 @@
+{
+"fish":["A finned swimmer with a forked tail","Side view of a small aquatic animal","A pointed tail and a single round eye"],
+"bus":["Front of a city transit vehicle","Wide windshield above a pair of wheels","Public transport with two headlights"],
+"train":["A locomotive coming down the tracks","Railway carriage seen head on","A metro arriving at a platform"],
+"rocket":["Spacecraft launching with a flame","A pointed nose and two fins","A space launch symbol"],
+"route":["Waypoints joined by a winding path","An itinerary from start to finish","A line connecting two map stops"],
+"fan":["Blades around a central hub","Air circulation symbol","A rotating propeller"],
+"building":["Office block with rows of windows","A tall urban structure","An apartment block seen from the street"],
+"factory":["Industrial plant with a chimney","Sawtooth roof above a workshop","Manufacturing facility"],
+"church":["Steeple above an arched doorway","Chapel with a cross","A place of worship with a tower"],
+"video":["Movie camera with a side lens","A recording device in profile","A box and a tapered viewfinder"],
+"radio":["A broadcast receiver with an antenna","A portable tuner","Music player with a dial"],
+"shuffle":["Two crossing directional arrows","Randomize a playlist","Swap the order of tracks"],
+"router":["Wireless access point with antennas","Home network equipment","A modem with tiny status lights"],
+"banknote":["A rectangular paper bill","Cash with a central medallion","Money in a single denomination"],
+"heart":["Two rounded lobes meeting at a point","A symbol of affection","A simple valentine"],
+"triangle":["A polygon with three sides","Pointed top over a horizontal base","A three cornered shape"],
+"download":["Save a file to this device","A downward arrow over a tray","Receive data from the network"],
+"star":["A five pointed shape","A favorite item marker","An award with pointed rays"]
+}

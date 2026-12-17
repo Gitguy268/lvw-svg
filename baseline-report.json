@@ -1,0 +1,47 @@
+{
+  "qwen-full": {
+    "valid": 0.7133333333333334,
+    "paths": 0.76,
+    "clip": 0.16266352514425914,
+    "renderable_vector": 0.7133333333333334,
+    "ssim": 0.4078494006792051,
+    "ink_iou": 0.11410474628136323,
+    "roundtrip_ssim": 0.713332581987868,
+    "median_paths": 1.0,
+    "conditional_clip": 0.22803297917419504,
+    "min_roundtrip_ssim": 0.0,
+    "svgo_pass": 214,
+    "checks": {
+      "valid": false,
+      "paths": true,
+      "svgo": false,
+      "clip": false
+    }
+  },
+  "base-text": {
+    "valid": 0,
+    "paths": 0,
+    "clip": 0.0,
+    "renderable_vector": 0,
+    "ssim": 0.0,
+    "ink_iou": 0.0,
+    "roundtrip_ssim": 0.0,
+    "median_paths": 0.0,
+    "conditional_clip": null,
+    "min_roundtrip_ssim": 0.0,
+    "svgo_pass": 0,
+    "checks": {
+      "valid": false,
+      "paths": true,
+      "svgo": false,
+      "clip": false
+    }
+  },
+  "test": "92fe45795456e75d5b28bb958b59f89cd9ab6378a0e8d6a66e137343818b92dc",
+  "minimum_clip": 0.19266352514425913,
+  "image": {
+    "renderable_vector": 1,
+    "ssim": 0.9811928131207265,
+    "ink_iou": 0.9691909082325069
+  }
+}

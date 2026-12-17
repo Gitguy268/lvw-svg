@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "valid": true,
+    "clip": true,
+    "paths": true,
+    "svgo": true,
+    "image": true
+  },
+  "candidate": {
+    "valid": 1,
+    "paths": 1.8066666666666666,
+    "clip": 0.22827642560005187,
+    "renderable_vector": 1,
+    "ssim": 0.6164338090119993,
+    "ink_iou": 0.23844997559155157,
+    "roundtrip_ssim": 0.9999861193642668,
+    "median_paths": 2.0,
+    "conditional_clip": 0.22827642560005187,
+    "min_roundtrip_ssim": 0.9988141024589905,
+    "svgo_pass": 300
+  },
+  "qwen": {
+    "valid": 0.7133333333333334,
+    "paths": 0.76,
+    "clip": 0.16266352514425914,
+    "renderable_vector": 0.7133333333333334,
+    "ssim": 0.4078494006792051,
+    "ink_iou": 0.11410474628136323,
+    "roundtrip_ssim": 0.713332581987868,
+    "median_paths": 1.0,
+    "conditional_clip": 0.22803297917419504,
+    "min_roundtrip_ssim": 0.0,
+    "svgo_pass": 214
+  },
+  "base": {
+    "valid": 0,
+    "paths": 0,
+    "clip": 0.0,
+    "renderable_vector": 0,
+    "ssim": 0.0,
+    "ink_iou": 0.0,
+    "roundtrip_ssim": 0.0,
+    "median_paths": 0.0,
+    "conditional_clip": null,
+    "min_roundtrip_ssim": 0.0,
+    "svgo_pass": 0
+  },
+  "image": {
+    "base": {
+      "renderable_vector": 1,
+      "ssim": 0.9811928131207265,
+      "ink_iou": 0.9691909082325069
+    },
+    "text": {
+      "renderable_vector": 1,
+      "ssim": 0.9811928131207265,
+      "ink_iou": 0.9691909082325069
+    }
+  },
+  "replay": true
+}

@@ -1,0 +1,22 @@
+LvW-SVG (Unlimited-Vector-Text)
+
+The base is Lucasgitguy-co/Unlimited-Vector, derived from Baidu Unlimited-SVG
+b639846 (MIT). The model is loaded separately. The scorer, image path and
+Modal stages adapt Gitguy268/unlimited-vector b3f6ad1. See LICENSE.
+https://huggingface.co/Lucasgitguy-co/Unlimited-Vector
+https://github.com/Gitguy268/unlimited-vector
+
+Icon geometry distributed through Iconify, with some colors, transforms
+and backgrounds changed. Follow the notices for the artwork you redistribute.
+
+Lucide (ISC, including derived Feather icons under MIT) — licenses/lucide
+Tabler (MIT, including search metadata and evaluation artwork) — licenses/tabler
+Heroicons (MIT) — licenses/heroicons
+Phosphor (MIT) — licenses/ph
+Iconoir (MIT) — licenses/iconoir
+
+Qwen/Qwen3.5-2B (Apache-2.0) is the caption teacher via the MLX community
+4-bit conversion and the BF16 evaluation baseline. OpenAI CLIP ViT-B/32
+is used for evaluation. Their weights are not included.
+Apple's mlx-lm runs the DeepSeek-compatible decoder. The Convert project
+informed the browser integration. Its application code is maintained separately.

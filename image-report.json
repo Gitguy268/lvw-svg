@@ -1,0 +1,466 @@
+{
+  "summary": {
+    "base": {
+      "renderable_vector": 1,
+      "ssim": 0.9811928131207265,
+      "ink_iou": 0.9691909082325069
+    },
+    "text": {
+      "renderable_vector": 1,
+      "ssim": 0.9811928131207265,
+      "ink_iou": 0.9691909082325069
+    }
+  },
+  "archived_outputs": true,
+  "fresh_chart_head": true,
+  "samples": [
+    {
+      "id": "icon-database",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9740463205075353,
+        "ink_iou": 0.9770809721697519
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9740463205075353,
+        "ink_iou": 0.9770809721697519
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-list-restart",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9026425163160575,
+        "ink_iou": 0.8300628161654344
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9026425163160575,
+        "ink_iou": 0.8300628161654344
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-arrow-big-left",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9458251167892989,
+        "ink_iou": 0.8720203027281791
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9458251167892989,
+        "ink_iou": 0.8720203027281791
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-filter-x",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9835484558232426,
+        "ink_iou": 0.977377461248429
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9835484558232426,
+        "ink_iou": 0.977377461248429
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-stamp",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9947718669766948,
+        "ink_iou": 0.9950746914916648
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9947718669766948,
+        "ink_iou": 0.9950746914916648
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-flame-kindling",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9837497126327722,
+        "ink_iou": 0.9792655508368724
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9837497126327722,
+        "ink_iou": 0.9792655508368724
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-circle-user",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.892234524713536,
+        "ink_iou": 0.7954256131715183
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.892234524713536,
+        "ink_iou": 0.7954256131715183
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-play",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.997737251761217,
+        "ink_iou": 0.9949126674580295
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.997737251761217,
+        "ink_iou": 0.9949126674580295
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-square-arrow-left",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.8952919599831016,
+        "ink_iou": 0.869248729570114
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.8952919599831016,
+        "ink_iou": 0.869248729570114
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-radio-tower",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9645363488155825,
+        "ink_iou": 0.961988569354985
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9645363488155825,
+        "ink_iou": 0.961988569354985
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-monitor-x",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9960792473050867,
+        "ink_iou": 0.9959574369220762
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9960792473050867,
+        "ink_iou": 0.9959574369220762
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-search",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9290380513456725,
+        "ink_iou": 0.8943273661152655
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9290380513456725,
+        "ink_iou": 0.8943273661152655
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-chevrons-left-right-ellipsis",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.951643934415212,
+        "ink_iou": 0.8955147153322195
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.951643934415212,
+        "ink_iou": 0.8955147153322195
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-cloud",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9967591239942019,
+        "ink_iou": 0.9915670039865072
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9967591239942019,
+        "ink_iou": 0.9915670039865072
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-user",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.9946803950822966,
+        "ink_iou": 0.9894329896907217
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.9946803950822966,
+        "ink_iou": 0.9894329896907217
+      },
+      "matches": true
+    },
+    {
+      "id": "icon-file-spreadsheet",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.995616001861977,
+        "ink_iou": 0.994852177198451
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.995616001861977,
+        "ink_iou": 0.994852177198451
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60000",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60001",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60002",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60003",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60004",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60005",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60006",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60007",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60008",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60009",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60010",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60011",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60012",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60013",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 0.999969191539764,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 0.999969191539764,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60014",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    },
+    {
+      "id": "chart-60015",
+      "base": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "text": {
+        "renderable_vector": 1,
+        "ssim": 1.0,
+        "ink_iou": 1.0
+      },
+      "matches": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "fish": [
+    "A finned swimmer with a forked tail.",
+    "A tiny fish icon in a side view.",
+    "A fish with a pointed tail and a single round eye."
+  ],
+  "bus": [
+    "Front of a city transit vehicle.",
+    "Wide windshield above a pair of wheels.",
+    "Two headlights illuminate the bus icon."
+  ],
+  "train": [
+    "A locomotive descending the tracks.",
+    "A head-on view of a classic railway carriage.",
+    "A metro arriving at a platform."
+  ],
+  "rocket": [
+    "Rocket igniting with a fiery flame.",
+    "A rocket with a pointed nose and two fins.",
+    "A rocket icon symbolizing a space launch."
+  ],
+  "route": [
+    "Winding path connecting waypoints.",
+    "A journey from beginning to end.",
+    "A line connecting two map stops."
+  ],
+  "fan": [
+    "Blades spin around a central hub.",
+    "Air circulation symbol.",
+    "A spinning propeller."
+  ],
+  "building": [
+    "Office block with rows of windows.",
+    "A towering urban skyline silhouette.",
+    "A modern apartment block viewed from the street."
+  ],
+  "factory": [
+    "Industrial factory with a tall chimney.",
+    "Sawtooth roof crowning a workshop.",
+    "Manufacturing facility icon."
+  ],
+  "church": [
+    "Steeple crowns an arched doorway.",
+    "A serene chapel crowned with a radiant cross.",
+    "A church icon featuring a towering spire."
+  ],
+  "video": [
+    "Movie camera lens with a side view.",
+    "A recording device in profile.",
+    "A box and a tapered viewfinder."
+  ],
+  "radio": [
+    "A broadcast receiver with an antenna.",
+    "A compact, portable tuner.",
+    "Music player with a dial."
+  ],
+  "shuffle": [
+    "Two crossing directional arrows.",
+    "Shuffle icon: Randomize a playlist.",
+    "Swap the order of tracks."
+  ],
+  "router": [
+    "Wireless access point with antennas.",
+    "Home network equipment icon.",
+    "A router with tiny status lights."
+  ],
+  "banknote": [
+    "A rectangular paper bill.",
+    "Cash with a central medallion.",
+    "A single denomination bill."
+  ],
+  "heart": [
+    "Two rounded lobes meeting at a point.",
+    "A heart icon symbolizes affection.",
+    "A simple heart symbol."
+  ],
+  "triangle": [
+    "A three-sided polygon.",
+    "Sharp peak with a wide base.",
+    "A three-cornered triangle shape."
+  ],
+  "download": [
+    "Save a file to this device.",
+    "Download icon: downward arrow over a tray.",
+    "Download: Receive data from the network."
+  ],
+  "star": [
+    "A five-pointed star shape.",
+    "A star icon marks your favorite item.",
+    "A star icon with sharp, radiating points."
+  ]
+}
