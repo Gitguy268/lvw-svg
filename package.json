@@ -2,10 +2,10 @@
   "dependencies": {
     "@iconify-json/heroicons": "^1.2.3",
     "@iconify-json/iconoir": "^1.2.12",
-    "@iconify-json/lucide": "^1.2.167",
+    "@iconify-json/lucide": "^1.2.168",
     "@iconify-json/ph": "^1.2.2",
-    "@iconify-json/tabler": "^1.2.52",
-    "@tabler/icons": "3.59.0",
+    "@iconify-json/tabler": "^1.2.53",
+    "@tabler/icons": "3.60.0",
     "svgo": "^4.1.0"
   }
 }
